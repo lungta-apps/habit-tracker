@@ -108,7 +108,7 @@ export default function HabitCell({
       onSetValue(null);
     } else if (/^\d+$/.test(trimmed)) {
       onSetValue(trimmed);
-    } else if (/^[a-zA-Z]{1,2}$/.test(trimmed)) {
+    } else if (/^.{1,2}$/.test(trimmed)) {
       onSetValue(trimmed);
     }
   };
